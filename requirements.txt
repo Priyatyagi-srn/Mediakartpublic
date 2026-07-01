@@ -1,0 +1,7 @@
+python-socketio[client]==5.10.0
+requests==2.31.0
+watchdog==4.0.1
+python-dotenv==1.0.0
+pywin32==311; sys_platform == "win32"
+psutil==5.9.8
+uiautomation==2.0.18; sys_platform == "win32"
